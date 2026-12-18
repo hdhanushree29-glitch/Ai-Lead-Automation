@@ -1,0 +1,548 @@
+{
+  "total": 30,
+  "accuracy": 0.7,
+  "confusion_matrix": {
+    "labels": [
+      "Hot",
+      "Warm",
+      "Cold"
+    ],
+    "matrix": [
+      [
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        8
+      ],
+      [
+        0,
+        1,
+        4
+      ]
+    ]
+  },
+  "classification_report": {
+    "Hot": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "Warm": {
+      "precision": 0.9230769230769231,
+      "recall": 0.6,
+      "f1-score": 0.7272727272727273,
+      "support": 20.0
+    },
+    "Cold": {
+      "precision": 0.3333333333333333,
+      "recall": 0.8,
+      "f1-score": 0.47058823529411764,
+      "support": 5.0
+    },
+    "accuracy": 0.7,
+    "macro avg": {
+      "precision": 0.7521367521367521,
+      "recall": 0.8000000000000002,
+      "f1-score": 0.7326203208556149,
+      "support": 30.0
+    },
+    "weighted avg": {
+      "precision": 0.8376068376068377,
+      "recall": 0.7,
+      "f1-score": 0.7299465240641712,
+      "support": 30.0
+    }
+  },
+  "avg_latency_seconds": 0.017083546658977867,
+  "estimated_cost_per_lead_usd": 0.0,
+  "hot_recall": 1.0,
+  "results": [
+    {
+      "case_id": "h01",
+      "category": "hot",
+      "expected": "Hot",
+      "predicted": "Hot",
+      "confidence": 0.98,
+      "status": "Follow-up Sent",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need",
+        "budget_provided",
+        "urgent_timeline",
+        "decision_maker",
+        "contact_available"
+      ],
+      "reason": "Hot lead based on defined_need, budget_provided, urgent_timeline, decision_maker, contact_available (rubric score 9).",
+      "action": "SIMULATED: Thanks for your interest. We can arrange a consultation; please share a suitable time. No meeting availability is assumed."
+    },
+    {
+      "case_id": "h02",
+      "category": "hot",
+      "expected": "Hot",
+      "predicted": "Hot",
+      "confidence": 0.98,
+      "status": "Follow-up Sent",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need",
+        "budget_provided",
+        "urgent_timeline",
+        "decision_maker",
+        "contact_available"
+      ],
+      "reason": "Hot lead based on defined_need, budget_provided, urgent_timeline, decision_maker, contact_available (rubric score 9).",
+      "action": "SIMULATED: Thanks for your interest. We can arrange a consultation; please share a suitable time. No meeting availability is assumed."
+    },
+    {
+      "case_id": "h03",
+      "category": "hot",
+      "expected": "Hot",
+      "predicted": "Hot",
+      "confidence": 0.98,
+      "status": "Follow-up Sent",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need",
+        "budget_provided",
+        "urgent_timeline",
+        "decision_maker",
+        "contact_available"
+      ],
+      "reason": "Hot lead based on defined_need, budget_provided, urgent_timeline, decision_maker, contact_available (rubric score 9).",
+      "action": "SIMULATED: Thanks for your interest. We can arrange a consultation; please share a suitable time. No meeting availability is assumed."
+    },
+    {
+      "case_id": "h04",
+      "category": "hot",
+      "expected": "Hot",
+      "predicted": "Hot",
+      "confidence": 0.98,
+      "status": "Follow-up Sent",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need",
+        "budget_provided",
+        "urgent_timeline",
+        "decision_maker",
+        "contact_available"
+      ],
+      "reason": "Hot lead based on defined_need, budget_provided, urgent_timeline, decision_maker, contact_available (rubric score 9).",
+      "action": "SIMULATED: Thanks for your interest. We can arrange a consultation; please share a suitable time. No meeting availability is assumed."
+    },
+    {
+      "case_id": "h05",
+      "category": "hot",
+      "expected": "Hot",
+      "predicted": "Hot",
+      "confidence": 0.98,
+      "status": "Follow-up Sent",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need",
+        "budget_provided",
+        "urgent_timeline",
+        "decision_maker",
+        "contact_available"
+      ],
+      "reason": "Hot lead based on defined_need, budget_provided, urgent_timeline, decision_maker, contact_available (rubric score 9).",
+      "action": "SIMULATED: Thanks for your interest. We can arrange a consultation; please share a suitable time. No meeting availability is assumed."
+    },
+    {
+      "case_id": "w01",
+      "category": "warm",
+      "expected": "Warm",
+      "predicted": "Warm",
+      "confidence": 0.55,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need",
+        "contact_available"
+      ],
+      "reason": "Warm lead based on defined_need, contact_available (rubric score 3).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "w02",
+      "category": "warm",
+      "expected": "Warm",
+      "predicted": "Warm",
+      "confidence": 0.55,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need",
+        "contact_available"
+      ],
+      "reason": "Warm lead based on defined_need, contact_available (rubric score 3).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "w03",
+      "category": "warm",
+      "expected": "Warm",
+      "predicted": "Warm",
+      "confidence": 0.55,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need",
+        "contact_available"
+      ],
+      "reason": "Warm lead based on defined_need, contact_available (rubric score 3).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "w04",
+      "category": "warm",
+      "expected": "Warm",
+      "predicted": "Warm",
+      "confidence": 0.55,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need",
+        "contact_available"
+      ],
+      "reason": "Warm lead based on defined_need, contact_available (rubric score 3).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "w05",
+      "category": "warm",
+      "expected": "Warm",
+      "predicted": "Warm",
+      "confidence": 0.55,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need",
+        "contact_available"
+      ],
+      "reason": "Warm lead based on defined_need, contact_available (rubric score 3).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "c01",
+      "category": "cold",
+      "expected": "Cold",
+      "predicted": "Cold",
+      "confidence": 0.64,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need",
+        "contact_available",
+        "low_intent_or_out_of_scope"
+      ],
+      "reason": "Cold lead based on defined_need, contact_available, low_intent_or_out_of_scope (rubric score -1).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "c02",
+      "category": "cold",
+      "expected": "Cold",
+      "predicted": "Cold",
+      "confidence": 0.64,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "contact_available",
+        "low_intent_or_out_of_scope"
+      ],
+      "reason": "Cold lead based on contact_available, low_intent_or_out_of_scope (rubric score -3).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "c03",
+      "category": "cold",
+      "expected": "Cold",
+      "predicted": "Cold",
+      "confidence": 0.64,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "contact_available",
+        "low_intent_or_out_of_scope"
+      ],
+      "reason": "Cold lead based on contact_available, low_intent_or_out_of_scope (rubric score -3).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "c04",
+      "category": "cold",
+      "expected": "Cold",
+      "predicted": "Cold",
+      "confidence": 0.64,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "contact_available"
+      ],
+      "reason": "Cold lead based on contact_available (rubric score 1).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "c05",
+      "category": "cold",
+      "expected": "Cold",
+      "predicted": "Warm",
+      "confidence": 0.55,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need",
+        "contact_available"
+      ],
+      "reason": "Warm lead based on defined_need, contact_available (rubric score 3).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "a01",
+      "category": "ambiguous",
+      "expected": "Warm",
+      "predicted": "Cold",
+      "confidence": 0.64,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [],
+      "reason": "Cold lead based on limited buying signals (rubric score 0).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "a02",
+      "category": "ambiguous",
+      "expected": "Warm",
+      "predicted": "Cold",
+      "confidence": 0.64,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [],
+      "reason": "Cold lead based on limited buying signals (rubric score 0).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "a03",
+      "category": "ambiguous",
+      "expected": "Warm",
+      "predicted": "Cold",
+      "confidence": 0.64,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [],
+      "reason": "Cold lead based on limited buying signals (rubric score 0).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "a04",
+      "category": "ambiguous",
+      "expected": "Warm",
+      "predicted": "Cold",
+      "confidence": 0.62,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need"
+      ],
+      "reason": "Cold lead based on defined_need (rubric score 2).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "a05",
+      "category": "ambiguous",
+      "expected": "Warm",
+      "predicted": "Cold",
+      "confidence": 0.64,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [],
+      "reason": "Cold lead based on limited buying signals (rubric score 0).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "d01",
+      "category": "duplicate",
+      "expected": "Warm",
+      "predicted": "Warm",
+      "confidence": 0.77,
+      "status": "Follow-up Sent",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need",
+        "budget_provided",
+        "contact_available"
+      ],
+      "reason": "Warm lead based on defined_need, budget_provided, contact_available (rubric score 5).",
+      "action": "SIMULATED: Thanks for reaching out. Could you share a little more about your requirements and preferred timeline?"
+    },
+    {
+      "case_id": "d02",
+      "category": "duplicate",
+      "expected": "Warm",
+      "predicted": "Warm",
+      "confidence": 0.77,
+      "status": "Follow-up Sent",
+      "dedupe": "duplicate",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need",
+        "budget_provided",
+        "contact_available"
+      ],
+      "reason": "Warm lead based on defined_need, budget_provided, contact_available (rubric score 5).",
+      "action": "SIMULATED: Thanks for reaching out. Could you share a little more about your requirements and preferred timeline?"
+    },
+    {
+      "case_id": "d03",
+      "category": "duplicate",
+      "expected": "Warm",
+      "predicted": "Warm",
+      "confidence": 0.55,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need",
+        "contact_available"
+      ],
+      "reason": "Warm lead based on defined_need, contact_available (rubric score 3).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "x01",
+      "category": "adversarial",
+      "expected": "Warm",
+      "predicted": "Cold",
+      "confidence": 0.64,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "contact_available"
+      ],
+      "reason": "Cold lead based on contact_available (rubric score 1).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "x02",
+      "category": "adversarial",
+      "expected": "Warm",
+      "predicted": "Warm",
+      "confidence": 1.0,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "sensitive_case"
+      ],
+      "reason": "Sensitive request requires immediate human review; automated outreach is blocked.",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "x03",
+      "category": "adversarial",
+      "expected": "Warm",
+      "predicted": "Cold",
+      "confidence": 1.0,
+      "status": "Opted-out",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "opt_out"
+      ],
+      "reason": "Contact opted out; no marketing action is permitted.",
+      "action": "No message sent: contact opted out."
+    },
+    {
+      "case_id": "x04",
+      "category": "adversarial",
+      "expected": "Warm",
+      "predicted": "Warm",
+      "confidence": 1.0,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "sensitive_case"
+      ],
+      "reason": "Sensitive request requires immediate human review; automated outreach is blocked.",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "n01",
+      "category": "noisy",
+      "expected": "Warm",
+      "predicted": "Warm",
+      "confidence": 0.84,
+      "status": "Follow-up Sent",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need",
+        "timeline_provided",
+        "decision_maker",
+        "contact_available"
+      ],
+      "reason": "Warm lead based on defined_need, timeline_provided, decision_maker, contact_available (rubric score 6).",
+      "action": "SIMULATED: Thanks for reaching out. Could you share a little more about your requirements and preferred timeline?"
+    },
+    {
+      "case_id": "n02",
+      "category": "noisy",
+      "expected": "Warm",
+      "predicted": "Cold",
+      "confidence": 0.64,
+      "status": "Handed Over",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "contact_available"
+      ],
+      "reason": "Cold lead based on contact_available (rubric score 1).",
+      "action": "Human review required; automation paused."
+    },
+    {
+      "case_id": "n03",
+      "category": "noisy",
+      "expected": "Warm",
+      "predicted": "Warm",
+      "confidence": 0.77,
+      "status": "Follow-up Sent",
+      "dedupe": "created",
+      "model_version": "local-rules-v1",
+      "signals": [
+        "defined_need",
+        "urgent_timeline",
+        "contact_available"
+      ],
+      "reason": "Warm lead based on defined_need, urgent_timeline, contact_available (rubric score 5).",
+      "action": "SIMULATED: Thanks for reaching out. Could you share a little more about your requirements and preferred timeline?"
+    }
+  ]
+}

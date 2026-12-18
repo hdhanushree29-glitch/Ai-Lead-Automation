@@ -1,0 +1,18 @@
+flowchart TD
+ A[Instagram-style webhook] --> C[Capture + normalize]
+ B[Website form webhook] --> C
+ C --> D{Idempotency / dedupe}
+ D -->|Existing lead| E[Log duplicate; stop]
+ D -->|New lead| F[Schema validation]
+ F --> G[Qualification extractor]
+ G --> H{Valid structured output?}
+ H -->|Retry/fallback| I[Local fallback / error review]
+ H -->|Valid| J[SQLite CRM + activity]
+ I --> J
+ J --> K[Deterministic scoring + confidence]
+ K --> L{Guardrails}
+ L -->|Opt-out| M[Opted-out; suppress]
+ L -->|Sensitive / low confidence| N[Human handover]
+ L -->|Hot| O[Consultation invitation]
+ L -->|Warm| P[Personalized follow-up]
+ L -->|Cold| Q[Nurture / park]
